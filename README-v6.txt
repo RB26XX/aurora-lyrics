@@ -1,0 +1,2 @@
+AURORA STUDIO 06
+Upload aurora.html and aurora-demo-06.mp3 into the root of the existing repository (main). Open /aurora-lyrics/aurora.html. Menu links to existing index.html, spotify.html and motion.html. No previous files are replaced. Spotify Companion remains separate from independent audio visualization. Local audio + LRC or original demo supported. Word timing estimated unless enhanced LRC. Battery mode reduces update rate to 30 fps.
